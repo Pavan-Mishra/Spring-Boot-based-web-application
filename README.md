@@ -143,10 +143,6 @@ Docker and PostgreSQL are only needed if you choose the PostgreSQL/Docker setup.
 
 Clone the project:
 
-```bash
-git clone https://github.com/imrajeevnayan/Food-Fiesta.git
-cd Food-Fiesta
-```
 
 Run the application:
 
@@ -232,7 +228,7 @@ PostgreSQL should be running on port `5432`, and the `foodfiesta` database shoul
 
 To enable Google login:
 
-1. Go to [Google Cloud Console](https://console.cloud.google.com/).
+1. Go to Google Cloud Console.
 2. Create an OAuth 2.0 Client ID.
 3. Add this authorized redirect URI:
 
